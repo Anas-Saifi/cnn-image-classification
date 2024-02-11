@@ -1,3 +1,4 @@
 2024-01-25 21:07 - initial commit: CNN Image Classification setup
 2024-02-01 11:53 - train baseline model: 2024-02-01 11:53
 2024-02-09 19:18 - tune hyperparameters: 2024-02-09 19:18
+2024-02-11 14:42 - add evaluation metrics: 2024-02-11 14:42
