@@ -16,3 +16,4 @@
 2024-08-27 21:46 - add evaluation metrics: 2024-08-27 21:46
 2024-09-18 09:24 - improve data preprocessing: 2024-09-18 09:24
 2024-10-01 09:59 - update README with new results: 2024-10-01 09:59
+2024-10-02 18:46 - refactor training code: 2024-10-02 18:46
