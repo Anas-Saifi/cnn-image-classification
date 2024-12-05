@@ -21,3 +21,4 @@
 2024-10-10 10:12 - experiment with new features: 2024-10-10 10:12
 2024-11-01 15:33 - save best model checkpoint: 2024-11-01 15:33
 2024-11-06 14:13 - evaluate model performance: 2024-11-06 14:13
+2024-12-05 09:56 - fix training instability: 2024-12-05 09:56
