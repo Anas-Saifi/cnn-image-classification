@@ -32,3 +32,4 @@
 2025-01-15 18:38 - add data visualization: 2025-01-15 18:38
 2025-01-27 10:47 - experiment with new features: 2025-01-27 10:47
 2025-02-01 15:54 - save best model checkpoint: 2025-02-01 15:54
+2025-02-06 18:14 - evaluate model performance: 2025-02-06 18:14
