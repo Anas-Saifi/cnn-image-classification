@@ -46,3 +46,4 @@
 2025-06-04 11:24 - save best model checkpoint: 2025-06-04 11:24
 2025-06-04 21:43 - evaluate model performance: 2025-06-04 21:43
 2025-06-05 15:07 - fix training instability: 2025-06-05 15:07
+2025-06-07 08:14 - add learning rate scheduling: 2025-06-07 08:14
