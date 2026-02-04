@@ -81,3 +81,4 @@
 2026-01-22 16:23 - experiment with new features: 2026-01-22 16:23
 2026-01-27 19:54 - save best model checkpoint: 2026-01-27 19:54
 2026-02-03 14:32 - evaluate model performance: 2026-02-03 14:32
+2026-02-04 21:32 - fix training instability: 2026-02-04 21:32
