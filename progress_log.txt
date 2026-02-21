@@ -83,3 +83,4 @@
 2026-02-03 14:32 - evaluate model performance: 2026-02-03 14:32
 2026-02-04 21:32 - fix training instability: 2026-02-04 21:32
 2026-02-06 12:27 - add learning rate scheduling: 2026-02-06 12:27
+2026-02-21 08:50 - train baseline model: 2026-02-21 08:50
